@@ -1,0 +1,5 @@
+.godot/
+star-lamp-study/build/*
+!star-lamp-study/build/.gdignore
+star-lamp-study/android/
+.DS_Store
